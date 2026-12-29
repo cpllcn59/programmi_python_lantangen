@@ -1,0 +1,5 @@
+Temperature Data
+----------------
+
+Fahrenheit degrees: 67.2
+
